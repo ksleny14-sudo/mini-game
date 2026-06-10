@@ -1,0 +1,28 @@
+$palette: (
+  bg: #071018,
+  panel: rgba(255, 255, 255, 0.06),
+  panel2: rgba(255, 255, 255, 0.1),
+  text: #e7f0ff,
+  danger: #ff4d6d,
+  accent: #5eead4,
+  accent2: #60a5fa
+);
+
+@mixin glow-border($color, $radius: 12px) {
+  border: 1px solid rgba($color, 0.55);
+  border-radius: $radius;
+  box-shadow:
+    0 0 0 1px rgba($color, 0.08),
+    0 0 18px rgba($color, 0.25);
+}
+
+:root {
+  --px-bg: map-get($palette, bg);
+  --px-panel: map-get($palette, panel);
+  --px-panel2: map-get($palette, panel2);
+  --px-text: map-get($palette, text);
+  --px-danger: map-get($palette, danger);
+  --px-accent: map-get($palette, accent);
+  --px-accent2: map-get($palette, accent2);
+}
+

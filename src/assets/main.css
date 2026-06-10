@@ -1,0 +1,18 @@
+@import './base.css';
+@import './pixelforge-survivor.scss';
+
+:root {
+  background: var(--px-bg);
+}
+
+#app {
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--px-bg);
+  color: var(--px-text);
+}
+
